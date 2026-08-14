@@ -43,9 +43,3 @@ The project documents the evolution of a quantitative strategy across four stage
 
 ---
 
-### Why this is "Wholesome" for your GitHub:
-
-1. **It shows Honesty:** You aren't claiming you made 1,000,000%. You are showing how you **managed risk**, which is what real pros care about.
-2. **It shows Depth:** You used SHAP and Time-Series splits, proving you know the common pitfalls of ML in finance.
-3. **Visuals:** Once you upload this, you can include the **Magenta Line vs. Gray Line** plot to immediately catch a viewer's eye.
-
